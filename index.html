@@ -24,7 +24,7 @@ body{background:var(--paper);color:var(--ink);font:16px/1.6 var(--body);-webkit-
 /* top bar */
 .top{display:flex;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:1px solid var(--rule)}
 .top img{height:42px;width:auto;display:block}
-.top .label{display:flex;align-items:center;gap:8px;color:var(--ok)}
+.top .label{display:flex;align-items:center;gap:8px;color:var(--ok);white-space:nowrap;font-size:10px}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(31,122,77,.5);animation:ping 2.4s infinite}
 @keyframes ping{70%{box-shadow:0 0 0 8px rgba(31,122,77,0)}100%{box-shadow:0 0 0 0 rgba(31,122,77,0)}}
 
@@ -109,7 +109,6 @@ footer small{color:#8f8d87;font-size:13px}
   .promise{grid-template-columns:1fr}.promise div,.promise div+div{padding:26px 0;border-right:0;border-bottom:1px solid var(--rule)}
   .alert{grid-template-columns:1fr;gap:14px;padding:26px 22px}
   .band .wrap{padding-top:70px;padding-bottom:70px}
-  .top .label span.t{display:none}
 }
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.dot,.stamp path{animation:none;stroke-dashoffset:0}}
 
