@@ -33,7 +33,7 @@ body{background:var(--paper);color:var(--ink);font:16px/1.6 var(--body);-webkit-
 .eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:26px}
 .bars{display:flex;gap:4px}.bars i{display:block;width:7px;height:18px;transform:skewX(-14deg)}
 .bars i:first-child{background:var(--red)}.bars i:last-child{background:var(--amber)}
-h1{font:italic 800 clamp(40px,6.4vw,84px)/.98 var(--display);font-stretch:118%;letter-spacing:-.025em;text-transform:uppercase}
+h1{font:italic 800 clamp(36px,5.2vw,68px)/1.02 var(--display);font-stretch:100%;letter-spacing:-.025em;text-transform:uppercase}
 h1 em{font-style:italic;position:relative;white-space:nowrap}
 h1 em::after{content:"";position:absolute;left:-2%;right:-2%;bottom:.04em;height:.14em;background:var(--amber);transform:skewX(-14deg);z-index:-1}
 .lead{margin-top:28px;max-width:470px;color:var(--ink2);font-size:18px}
@@ -52,7 +52,7 @@ h1 em::after{content:"";position:absolute;left:-2%;right:-2%;bottom:.04em;height
 .stamp svg{width:14px;height:14px}
 .stamp path{stroke-dasharray:24;stroke-dashoffset:24;animation:draw .6s .5s ease forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
-.cert h2{font:800 italic 26px/1.15 var(--display);font-stretch:112%;text-transform:uppercase;letter-spacing:-.01em;margin-bottom:22px}
+.cert h2{font:800 italic 26px/1.15 var(--display);font-stretch:100%;text-transform:uppercase;letter-spacing:-.01em;margin-bottom:22px}
 dl{border-top:1px solid var(--rule)}
 dl div{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px dashed var(--rule)}
 dt{font-size:13px;color:var(--mute)}
@@ -64,14 +64,14 @@ dd{font-weight:600;font-size:14px;text-align:right;font-variant-numeric:tabular-
 .band{position:relative;background:#000 url(assets/hero.jpg) center 62%/cover;color:#fff;overflow:hidden}
 .band::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.88) 0,rgba(0,0,0,.35) 60%,rgba(0,0,0,.1))}
 .band .wrap{position:relative;z-index:1;padding-top:110px;padding-bottom:110px}
-.band q{display:block;quotes:none;font:italic 800 clamp(28px,4vw,52px)/1.05 var(--display);font-stretch:115%;text-transform:uppercase;letter-spacing:-.02em;max-width:620px}
+.band q{display:block;quotes:none;font:italic 800 clamp(28px,4vw,52px)/1.05 var(--display);font-stretch:100%;text-transform:uppercase;letter-spacing:-.02em;max-width:620px}
 .band q span{color:var(--amber)}
 .band p{margin-top:22px;max-width:440px;color:#d4d2cc}
 
 /* steps */
 .sec{padding:80px 0;border-top:1px solid var(--rule)}
 .sec-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px}
-.sec h3{font:800 italic clamp(28px,3.6vw,44px)/1.02 var(--display);font-stretch:115%;text-transform:uppercase;letter-spacing:-.02em;margin-top:16px}
+.sec h3{font:800 italic clamp(28px,3.6vw,44px)/1.02 var(--display);font-stretch:100%;text-transform:uppercase;letter-spacing:-.02em;margin-top:16px}
 .steps{list-style:none;counter-reset:s}
 .steps li{counter-increment:s;display:grid;grid-template-columns:64px 1fr;gap:12px;padding:26px 0;border-top:1px solid var(--rule)}
 .steps li:last-child{border-bottom:1px solid var(--rule)}
@@ -84,7 +84,7 @@ dd{font-weight:600;font-size:14px;text-align:right;font-variant-numeric:tabular-
 .promise div{padding:36px 30px 36px 0;border-right:1px solid var(--rule)}
 .promise div+div{padding-left:30px}
 .promise div:last-child{border-right:0}
-.promise h4{font:800 italic 18px var(--display);font-stretch:112%;text-transform:uppercase;margin:14px 0 8px}
+.promise h4{font:800 italic 18px var(--display);font-stretch:100%;text-transform:uppercase;margin:14px 0 8px}
 .promise p{color:var(--ink2);font-size:15px}
 .promise .bars i{height:14px;width:5px}
 
