@@ -46,8 +46,8 @@ h1 em::after{content:"";position:absolute;left:-2%;right:-2%;bottom:.04em;height
 /* certificate */
 .cert{position:relative;min-width:0;background:var(--card);border:1px solid var(--rule);box-shadow:0 1px 0 #fff inset,0 30px 60px -30px rgba(11,11,11,.28);padding:30px 30px 26px}
 .cert::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--ink) 0 70%,var(--red) 70% 85%,var(--amber) 85%)}
-.cert-h{display:flex;justify-content:space-between;align-items:flex-start;margin:6px 0 22px}
-.cert-h img{height:34px;width:auto}
+.cert-h{display:flex;justify-content:space-between;align-items:center;gap:20px;margin:6px 0 22px}
+.cert-h img{height:30px;width:auto;min-width:0;flex:0 1 auto}.stamp{flex:none}
 .stamp{display:inline-flex;align-items:center;gap:7px;padding:7px 12px;background:var(--ok-bg);color:var(--ok);font:700 11px var(--body);letter-spacing:.14em;text-transform:uppercase;border-radius:2px}
 .stamp svg{width:14px;height:14px}
 .stamp path{stroke-dasharray:24;stroke-dashoffset:24;animation:draw .6s .5s ease forwards}
@@ -159,7 +159,7 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--red);outline-offse
 
     <aside class="cert" aria-label="Verification certificate">
       <div class="seal" aria-hidden="true">
-        <svg viewBox="0 0 120 120"><defs><path id="c" d="M60 60m-45 0a45 45 0 1 1 90 0a45 45 0 1 1 -90 0"/></defs><circle cx="60" cy="60" r="58" fill="#f2a100"/><circle cx="60" cy="60" r="55" fill="none" stroke="#0b0b0b" stroke-width="1" stroke-dasharray="2 3"/><text font-family="Arial Black,Arial" font-weight="900" font-size="11.5" letter-spacing="3.1" fill="#0b0b0b"><textPath href="#c">GENUINE · VERIFIED · EÜ TECH · </textPath></text></svg>
+        <svg viewBox="0 0 120 120"><defs><path id="c" d="M60 60m-45 0a45 45 0 1 1 90 0a45 45 0 1 1 -90 0"/></defs><circle cx="60" cy="60" r="58" fill="#f2a100"/><circle cx="60" cy="60" r="55" fill="none" stroke="#0b0b0b" stroke-width="1" stroke-dasharray="2 3"/><text font-family="Arial Black,Arial" font-weight="900" font-size="10" fill="#0b0b0b"><textPath href="#c" textLength="276" lengthAdjust="spacing">GENUINE · VERIFIED · EÜ TECH · </textPath></text></svg>
         <div class="core"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></i></div>
       </div>
       <div class="cert-h">
