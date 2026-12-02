@@ -16,8 +16,9 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
+html,body{overflow-x:hidden}
 body{background:var(--paper);color:var(--ink);font:16px/1.6 var(--body);-webkit-font-smoothing:antialiased}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:clamp(20px,5vw,48px)}
 .label{font:600 11px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
 
 /* top bar */
@@ -28,7 +29,7 @@ body{background:var(--paper);color:var(--ink);font:16px/1.6 var(--body);-webkit-
 @keyframes ping{70%{box-shadow:0 0 0 8px rgba(31,122,77,0)}100%{box-shadow:0 0 0 0 rgba(31,122,77,0)}}
 
 /* hero */
-.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding:72px 0 80px}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,64px);align-items:center;padding:clamp(40px,7vw,80px) 0}
 .eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:26px}
 .bars{display:flex;gap:4px}.bars i{display:block;width:7px;height:18px;transform:skewX(-14deg)}
 .bars i:first-child{background:var(--red)}.bars i:last-child{background:var(--amber)}
@@ -43,7 +44,7 @@ h1 em::after{content:"";position:absolute;left:-2%;right:-2%;bottom:.04em;height
 .btn:not(.solid):hover{background:var(--ink);color:#fff}
 
 /* certificate */
-.cert{position:relative;background:var(--card);border:1px solid var(--rule);box-shadow:0 1px 0 #fff inset,0 30px 60px -30px rgba(11,11,11,.28);padding:30px 30px 26px;transform:rotate(1.2deg)}
+.cert{position:relative;min-width:0;background:var(--card);border:1px solid var(--rule);box-shadow:0 1px 0 #fff inset,0 30px 60px -30px rgba(11,11,11,.28);padding:30px 30px 26px}
 .cert::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--ink) 0 70%,var(--red) 70% 85%,var(--amber) 85%)}
 .cert-h{display:flex;justify-content:space-between;align-items:flex-start;margin:6px 0 22px}
 .cert-h img{height:24px}
@@ -68,7 +69,7 @@ dd{font-weight:600;font-size:14px;text-align:right;font-variant-numeric:tabular-
 .band p{margin-top:22px;max-width:440px;color:#d4d2cc}
 
 /* steps */
-.sec{padding:96px 0;border-bottom:1px solid var(--rule)}
+.sec{padding:80px 0;border-top:1px solid var(--rule)}
 .sec-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px}
 .sec h3{font:800 italic clamp(28px,3.6vw,44px)/1.02 var(--display);font-stretch:115%;text-transform:uppercase;letter-spacing:-.02em;margin-top:16px}
 .steps{list-style:none;counter-reset:s}
@@ -88,7 +89,7 @@ dd{font-weight:600;font-size:14px;text-align:right;font-variant-numeric:tabular-
 .promise .bars i{height:14px;width:5px}
 
 /* warning */
-.alert{margin:80px 0;display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;padding:30px 34px;background:var(--card);border:1px solid var(--rule);border-left:5px solid var(--red)}
+.alert{margin:64px 0;display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;padding:30px 34px;background:var(--card);border:1px solid var(--rule);border-left:5px solid var(--red)}
 .alert b{font-size:18px;display:block}
 .alert p{color:var(--ink2);font-size:15px}
 .alert svg{width:34px;height:34px;color:var(--red)}
@@ -104,7 +105,7 @@ footer small{color:#8f8d87;font-size:13px}
 @media(max-width:860px){
   .hero{grid-template-columns:1fr;gap:44px;padding:44px 0 56px}
   .cert{transform:none}
-  .sec{padding:64px 0}.sec-grid{grid-template-columns:1fr;gap:32px}
+  .sec{padding:56px 0}.sec-grid{grid-template-columns:1fr;gap:32px}
   .promise{grid-template-columns:1fr}.promise div,.promise div+div{padding:26px 0;border-right:0;border-bottom:1px solid var(--rule)}
   .alert{grid-template-columns:1fr;gap:14px;padding:26px 22px}
   .band .wrap{padding-top:70px;padding-bottom:70px}
@@ -117,11 +118,11 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
 .wrap,.band,footer,.ticker{position:relative;z-index:1}
 h1 em::after{bottom:.02em;height:.16em;z-index:-1}
 .hero>div:first-child{position:relative}
-.seal{position:absolute;right:-30px;bottom:-46px;width:112px;height:112px;z-index:3;filter:drop-shadow(0 8px 14px rgba(0,0,0,.18))}
+.seal{position:absolute;right:22px;bottom:18px;width:84px;height:84px;z-index:3}
 .seal svg{width:100%;height:100%;animation:spin 28s linear infinite}
 .seal .core{position:absolute;inset:0;display:grid;place-items:center}
-.seal .core i{width:46px;height:46px;border-radius:50%;background:var(--ink);display:grid;place-items:center}
-.seal .core svg{width:22px;height:22px;animation:none;color:var(--amber)}
+.seal .core i{width:34px;height:34px;border-radius:50%;background:var(--ink);display:grid;place-items:center}
+.seal .core svg{width:16px;height:16px;animation:none;color:var(--amber)}
 @keyframes spin{to{transform:rotate(360deg)}}
 .cert dd.mono{font-family:Consolas,"SF Mono",Menlo,monospace;letter-spacing:.04em}
 .ticker{background:var(--ink);overflow:hidden;white-space:nowrap;border-block:1px solid #000}
@@ -137,7 +138,7 @@ h1 em::after{bottom:.02em;height:.16em;z-index:-1}
 .faq p{margin-top:12px;color:var(--ink2);max-width:640px}
 a:focus-visible,summary:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 .foot-links{display:flex;gap:22px;font-size:13px}.foot-links a{color:#cfcdc7;text-decoration:none;border-bottom:1px solid #444}.foot-links a:hover{color:var(--amber);border-color:var(--amber)}
-@media(max-width:860px){.seal{right:-6px;bottom:-50px;width:92px;height:92px}.seal .core i{width:38px;height:38px}}
+
 @media(prefers-reduced-motion:reduce){.seal svg,.ticker div{animation:none}}
 </style>
 </head>
@@ -181,15 +182,6 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--red);outline-offse
   </section>
 </div>
 
-<div class="ticker" aria-hidden="true"><div><b>Deutsche Präzision</b><span>■</span><b>Genuine &amp; verified</b><span>■</span><b>Engineered in Germany</b><span>■</span><b>Deutsche Präzision</b><span>■</span><b>Genuine &amp; verified</b><span>■</span><b>Engineered in Germany</b><span>■</span><b>Deutsche Präzision</b><span>■</span><b>Genuine &amp; verified</b><span>■</span><b>Engineered in Germany</b><span>■</span><b>Deutsche Präzision</b><span>■</span><b>Genuine &amp; verified</b><span>■</span><b>Engineered in Germany</b><span>■</span><b>Deutsche Präzision</b><span>■</span><b>Genuine &amp; verified</b><span>■</span><b>Engineered in Germany</b><span>■</span><b>Deutsche Präzision</b><span>■</span><b>Genuine &amp; verified</b><span>■</span><b>Engineered in Germany</b><span>■</span><b>Deutsche Präzision</b><span>■</span><b>Genuine &amp; verified</b><span>■</span><b>Engineered in Germany</b><span>■</span><b>Deutsche Präzision</b><span>■</span><b>Genuine &amp; verified</b><span>■</span><b>Engineered in Germany</b><span>■</span></div></div>
-
-<section class="band">
-  <div class="wrap">
-    <q class="rv">Powering <span>German</span> precision.</q>
-    <p class="rv">Every EÜ TECH part is built to exact tolerances, so it fits, performs and lasts the way it should.</p>
-  </div>
-</section>
-
 <div class="wrap">
   <section class="sec" id="verify">
     <div class="sec-grid">
@@ -199,26 +191,6 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--red);outline-offse
         <li><div><b>Scan opens this page</b><span>The code leads only to our official page. Genuine parts always show this confirmation.</span></div></li>
         <li><div><b>Match the serial</b><span>Compare the ID above with the one printed on your part and its packaging.</span></div></li>
       </ol>
-    </div>
-  </section>
-
-  <section class="sec">
-    <div class="rv" style="margin-bottom:20px"><span class="label">Our promise</span></div>
-    <div class="promise rv">
-      <div><span class="bars"><i></i><i></i></span><h4>Engineered in Germany</h4><p>Designed with tight tolerances and tested against demanding standards.</p></div>
-      <div><span class="bars"><i></i><i></i></span><h4>Inspected before dispatch</h4><p>Quality checks on every batch before a part leaves our hands.</p></div>
-      <div><span class="bars"><i></i><i></i></span><h4>Original, never imitation</h4><p>Counterfeit parts are a safety risk. Yours is the real thing.</p></div>
-    </div>
-  </section>
-
-  <section class="sec faq">
-    <div class="sec-grid">
-      <div class="rv"><span class="label">Questions</span><h3>Good to know</h3></div>
-      <div class="rv">
-        <details><summary>What does this page confirm?</summary><p>That the QR code on your part was issued by EÜ TECH and the part is an original product.</p></details>
-        <details><summary>Where do I find the serial number?</summary><p>It is printed on the part or its label, next to the QR code, and on the box.</p></details>
-        <details><summary>I bought from a third-party seller. Is it safe?</summary><p>If this page shows a matching serial, the part is genuine. If anything differs, contact us before fitting it.</p></details>
-      </div>
     </div>
   </section>
 
