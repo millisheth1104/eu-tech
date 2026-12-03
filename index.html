@@ -139,6 +139,12 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--red);outline-offse
 .foot-links{display:flex;gap:22px;font-size:13px}.foot-links a{color:#cfcdc7;text-decoration:none;border-bottom:1px solid #444}.foot-links a:hover{color:var(--amber);border-color:var(--amber)}
 
 @media(prefers-reduced-motion:reduce){.seal svg,.ticker div{animation:none}}
+
+.top{gap:16px}.top .label{margin-left:auto}
+.lang{display:flex;border:1.5px solid var(--ink)}
+.lang button{font:700 12px/1 var(--body);letter-spacing:.08em;padding:8px 11px;background:transparent;color:var(--ink);border:0;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.lang button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 </style>
 </head>
 <body>
@@ -147,30 +153,31 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--red);outline-offse
   <div class="top">
     <img src="assets/logo-black.svg" alt="EÜ TECH – Deutsche Präzision">
     <span class="label"><i class="dot"></i></span>
+    <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="de" aria-pressed="false">DE</button></div>
   </div>
 
   <section class="hero">
     <div>
-      <div class="eyebrow"><span class="bars"><i></i><i></i></span><span class="label">Verified original</span></div>
-      <h1>This is a <em>genuine</em> EÜ&nbsp;TECH product.</h1>
-      <p class="lead">Authentic and verified by EÜ TECH. The part you are holding was engineered in Germany and is not a copy.</p>
+      <div class="eyebrow"><span class="bars"><i></i><i></i></span><span class="label" data-i="eyebrow">Verified original</span></div>
+      <h1 data-i="h1" data-html>This is a <em>genuine</em> EÜ&nbsp;TECH product.</h1>
+      <p class="lead" data-i="lead">Authentic and verified by EÜ TECH. The part you are holding was engineered in Germany and is not a copy.</p>
     </div>
 
     <aside class="cert" aria-label="Verification certificate">
       <div class="seal" aria-hidden="true">
-        <svg viewBox="0 0 120 120"><defs><path id="c" d="M60 60m-45 0a45 45 0 1 1 90 0a45 45 0 1 1 -90 0"/></defs><circle cx="60" cy="60" r="58" fill="#f2a100"/><circle cx="60" cy="60" r="55" fill="none" stroke="#0b0b0b" stroke-width="1" stroke-dasharray="2 3"/><text font-family="Arial Black,Arial" font-weight="900" font-size="10" fill="#0b0b0b"><textPath href="#c" textLength="276" lengthAdjust="spacing">GENUINE · VERIFIED · EÜ TECH · </textPath></text></svg>
+        <svg viewBox="0 0 120 120"><defs><path id="c" d="M60 60m-45 0a45 45 0 1 1 90 0a45 45 0 1 1 -90 0"/></defs><circle cx="60" cy="60" r="58" fill="#f2a100"/><circle cx="60" cy="60" r="55" fill="none" stroke="#0b0b0b" stroke-width="1" stroke-dasharray="2 3"/><text font-family="Arial Black,Arial" font-weight="900" font-size="10" fill="#0b0b0b"><textPath href="#c" textLength="276" lengthAdjust="spacing" data-i="seal">GENUINE · VERIFIED · EÜ TECH · </textPath></text></svg>
         <div class="core"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></i></div>
       </div>
       <div class="cert-h">
         <img src="assets/logo-black.svg" alt="EÜ TECH">
-        <span class="stamp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Verified</span>
+        <span class="stamp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i="verified">Verified</span></span>
       </div>
-      <h2>Certificate of authenticity</h2>
+      <h2 data-i="cert">Certificate of authenticity</h2>
       <dl>
-        <div><dt>Status</dt><dd style="color:var(--ok)">Genuine product</dd></div>
-        <div><dt>Manufacturer</dt><dd>EÜ TECH GERMANY</dd></div>
-        <div><dt>Serial / batch ID</dt><dd class="mono" id="sn">GER563-28</dd></div>
-        <div><dt>Checked on</dt><dd id="dt">—</dd></div>
+        <div><dt data-i="status">Status</dt><dd style="color:var(--ok)" data-i="genuine">Genuine product</dd></div>
+        <div><dt data-i="mfr">Manufacturer</dt><dd>EÜ TECH GERMANY</dd></div>
+        <div><dt data-i="serial">Serial / batch ID</dt><dd class="mono" id="sn">GER563-28</dd></div>
+        <div><dt data-i="checked">Checked on</dt><dd id="dt">—</dd></div>
       </dl>
       <div class="cert-f"><span class="sig">Deutsche Präzision</span></div>
     </aside>
@@ -179,11 +186,11 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--red);outline-offse
 
 <div class="wrap">
   <div class="alert rv" id="explore">
-    <div><b>Explore more from EÜ TECH</b><p>Precision-engineered German parts, made for your car.</p></div>
+    <div><b data-i="ex_h">Explore more from EÜ TECH</b><p data-i="ex_p">Precision-engineered German parts, made for your car.</p></div>
     <div class="cta-row">
-      <a class="btn solid" href="https://www.eutech.example/products" target="_blank" rel="noopener">View other products</a>
-      <a class="btn" href="https://www.eutech.example/collection" target="_blank" rel="noopener">Explore our collection</a>
-      <a class="btn" href="https://www.eutech.example" target="_blank" rel="noopener">Visit website</a>
+      <a class="btn solid" href="https://www.eutech.example/products" target="_blank" rel="noopener" data-i="b1">View other products</a>
+      <a class="btn" href="https://www.eutech.example/collection" target="_blank" rel="noopener" data-i="b2">Explore our collection</a>
+      <a class="btn" href="https://www.eutech.example" target="_blank" rel="noopener" data-i="b3">Visit website</a>
     </div>
   </div>
 </div>
@@ -191,7 +198,7 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--red);outline-offse
 <footer>
   <div class="wrap foot">
     <div><img src="assets/logo-white.svg" alt="EÜ TECH"></div>
-    <div><small>© <span id="yr"></span> EÜ TECH · Germany · All rights reserved</small></div>
+    <div><small>© <span id="yr"></span> EÜ TECH · <span data-i="foot">Germany · All rights reserved</span></small></div>
   </div>
 </footer>
 
@@ -202,6 +209,19 @@ document.getElementById("dt").textContent=new Date().toLocaleDateString("en-GB",
 document.getElementById("yr").textContent=new Date().getFullYear();
 var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.15});
 document.querySelectorAll(".rv").forEach(function(el){io.observe(el)});
+
+var T={en:{eyebrow:"Verified original",h1:"This is a <em>genuine</em> EÜ&nbsp;TECH product.",lead:"Authentic and verified by EÜ TECH. The part you are holding was engineered in Germany and is not a copy.",seal:"GENUINE · VERIFIED · EÜ TECH · ",verified:"Verified",cert:"Certificate of authenticity",status:"Status",genuine:"Genuine product",mfr:"Manufacturer",serial:"Serial / batch ID",checked:"Checked on",ex_h:"Explore more from EÜ TECH",ex_p:"Precision-engineered German parts, made for your car.",b1:"View other products",b2:"Explore our collection",b3:"Visit website",foot:"Germany · All rights reserved",title:"Genuine Product – EÜ TECH",loc:"en-GB"},
+de:{eyebrow:"Verifiziertes Original",h1:"Dies ist ein <em>originales</em> EÜ&nbsp;TECH Produkt.",lead:"Echt und von EÜ TECH geprüft. Das Teil in Ihrer Hand wurde in Deutschland entwickelt und ist keine Fälschung.",seal:"ORIGINAL · GEPRÜFT · EÜ TECH · ",verified:"Verifiziert",cert:"Echtheitszertifikat",status:"Status",genuine:"Originalprodukt",mfr:"Hersteller",serial:"Seriennummer / Charge",checked:"Geprüft am",ex_h:"Mehr von EÜ TECH entdecken",ex_p:"Präzisionsteile aus Deutschland – für Ihr Fahrzeug.",b1:"Weitere Produkte ansehen",b2:"Kollektion entdecken",b3:"Website besuchen",foot:"Deutschland · Alle Rechte vorbehalten",title:"Originalprodukt – EÜ TECH",loc:"de-DE"}};
+function setLang(l){
+  var t=T[l];document.documentElement.lang=l;document.title=t.title;
+  document.querySelectorAll("[data-i]").forEach(function(el){var v=t[el.getAttribute("data-i")];if(v==null)return;if(el.hasAttribute("data-html"))el.innerHTML=v;else el.textContent=v});
+  document.getElementById("dt").textContent=new Date().toLocaleDateString(t.loc,{day:"2-digit",month:"short",year:"numeric"});
+  document.querySelectorAll(".lang button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.lang===l)});
+  try{localStorage.setItem("lang",l)}catch(e){}
+}
+document.querySelectorAll(".lang button").forEach(function(b){b.addEventListener("click",function(){setLang(b.dataset.lang)})});
+var saved=null;try{saved=localStorage.getItem("lang")}catch(e){}
+setLang(saved||((navigator.language||"").slice(0,2)==="de"?"de":"en"));
 </script>
 </body>
 </html>
