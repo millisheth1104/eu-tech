@@ -89,10 +89,10 @@ dd{font-weight:600;font-size:14px;text-align:right;font-variant-numeric:tabular-
 .promise .bars i{height:14px;width:5px}
 
 /* warning */
-.alert{margin:64px 0;display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;padding:30px 34px;background:var(--card);border:1px solid var(--rule);border-left:5px solid var(--red)}
+.alert{margin:64px 0;display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;padding:30px 34px;background:var(--card);border:1px solid var(--rule);border-left:5px solid var(--red)}
 .alert b{font-size:18px;display:block}
 .alert p{color:var(--ink2);font-size:15px}
-.alert svg{width:34px;height:34px;color:var(--red)}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap}
 
 footer{background:var(--ink);color:#fff;padding:56px 0 40px}
 .foot{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
@@ -107,7 +107,7 @@ footer small{color:#8f8d87;font-size:13px}
   .cert{transform:none}
   .sec{padding:56px 0}.sec-grid{grid-template-columns:1fr;gap:32px}
   .promise{grid-template-columns:1fr}.promise div,.promise div+div{padding:26px 0;border-right:0;border-bottom:1px solid var(--rule)}
-  .alert{grid-template-columns:1fr;gap:14px;padding:26px 22px}
+  .alert{grid-template-columns:1fr;gap:18px;padding:26px 22px}.cta-row .btn{flex:1 1 100%;text-align:center}
   .band .wrap{padding-top:70px;padding-bottom:70px}
 }
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.dot,.stamp path{animation:none;stroke-dashoffset:0}}
@@ -168,8 +168,8 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--red);outline-offse
       <h2>Certificate of authenticity</h2>
       <dl>
         <div><dt>Status</dt><dd style="color:var(--ok)">Genuine product</dd></div>
-        <div><dt>Manufacturer</dt><dd>EÜ TECH, Germany</dd></div>
-        <div><dt>Serial / batch ID</dt><dd class="mono" id="sn">Not provided</dd></div>
+        <div><dt>Manufacturer</dt><dd>EÜ TECH GERMANY</dd></div>
+        <div><dt>Serial / batch ID</dt><dd class="mono" id="sn">GER563-28</dd></div>
         <div><dt>Checked on</dt><dd id="dt">—</dd></div>
       </dl>
       <div class="cert-f"><span class="sig">Deutsche Präzision</span></div>
@@ -178,17 +178,20 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--red);outline-offse
 </div>
 
 <div class="wrap">
-  <div class="alert rv" id="report">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l10 18H2L12 3z"/><path d="M12 10v5M12 18v.01"/></svg>
-    <div><b>Serial doesn't match your part?</b><p>If the packaging looks altered or the number differs, stop using the part and tell us.</p></div>
-    <a class="btn solid" href="mailto:info@eutech.example">Contact EÜ TECH</a>
+  <div class="alert rv" id="explore">
+    <div><b>Explore more from EÜ TECH</b><p>Precision-engineered German parts, made for your car.</p></div>
+    <div class="cta-row">
+      <a class="btn solid" href="https://www.eutech.example/products" target="_blank" rel="noopener">View other products</a>
+      <a class="btn" href="https://www.eutech.example/collection" target="_blank" rel="noopener">Explore our collection</a>
+      <a class="btn" href="https://www.eutech.example" target="_blank" rel="noopener">Visit website</a>
+    </div>
   </div>
 </div>
 
 <footer>
   <div class="wrap foot">
     <div><img src="assets/logo-white.svg" alt="EÜ TECH"></div>
-    <div><div class="foot-links"><a href="mailto:info@eutech.example">Contact</a></div><small style="display:block;margin-top:14px">© <span id="yr"></span> EÜ TECH · Germany · All rights reserved</small></div>
+    <div><small>© <span id="yr"></span> EÜ TECH · Germany · All rights reserved</small></div>
   </div>
 </footer>
 
